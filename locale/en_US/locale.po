@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+
+msgid "plugins.generic.submittedFilter.displayName"
+msgstr "Submitted Filter"
+
+msgid "plugins.generic.submittedFilter.description"
+msgstr "Adds a \"Submitted\" filter to the editorial submissions lists that shows only completed submissions, excluding incomplete ones still in the submission wizard."
+
+msgid "plugins.generic.submittedFilter.filter.submitted"
+msgstr "Submitted"
